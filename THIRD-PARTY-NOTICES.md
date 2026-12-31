@@ -19,8 +19,10 @@ Vectory bundles the following third-party software and data. Each keeps its own 
 | Clipper (Angus Johnson) | Polygon clipping and offsetting | Boost Software License 1.0 |
 | jsbn (Tom Wu) | Big number arithmetic used by Clipper | BSD-style, see notice in the file |
 | three.js r170 and its loaders (three.js authors) | 3D engine | MIT |
+| cannon-es (cannon.js, Stefan Hedman, and the cannon-es contributors) | 3D collisions | MIT |
 | mp4-muxer | MP4 export | MIT |
 | gifenc | GIF export | MIT |
+| Liberation Sans Bold, outlines of the digits only (Google Corporation, Red Hat, Inc.) | Numbers on 3D charts | SIL Open Font License 1.1 |
 | 100STYLE dataset (Ian Mason, Sebastian Starke, Taku Komura) | Source data for the built-in walk and run cycles | CC BY 4.0 |
 | Ghostscript / GhostPDL (Artifex Software) in `eps.js` | EPS and PostScript import | AGPL-3.0 |
 
